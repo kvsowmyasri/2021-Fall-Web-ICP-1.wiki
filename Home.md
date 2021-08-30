@@ -8,6 +8,8 @@ Welcome to the 2021-Fall-Web-ICP-1 wiki!
 
 ![ICP-3](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.37.42%20PM.png)
 
+#Repository in Local
+
 ![ICP-4](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.38.24%20PM.png)
 
 ![ICP-5](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.42.28%20PM.png)
