@@ -28,10 +28,11 @@ Welcome to the 2021-Fall-Web-ICP-1 wiki!
 
 ![ICP-8](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.47.33%20PM.png)
 
-Created a branch named ICP-1
-
+# Created a branch named ICP-1
 
 ![ICP-11](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%207.15.33%20PM.png)
+
+
 ![ICP-9](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-30%20at%208.40.15%20AM.png)
 ![ICP-10](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Image%208-30-21%20at%201.43%20PM.jpg)
 
