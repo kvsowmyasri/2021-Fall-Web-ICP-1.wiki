@@ -20,7 +20,7 @@ Welcome to the 2021-Fall-Web-ICP-1 wiki!
 
 ![ICP-6](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.44.45%20PM.png)
 
-# Pushed the same changes in WebStrom IDE
+# Pushed the same changes from WebStrom IDE
 
 ![ICP-7](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.45.12%20PM.png)
 
@@ -32,17 +32,24 @@ Welcome to the 2021-Fall-Web-ICP-1 wiki!
 
 ![ICP-11](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%207.15.33%20PM.png)
 
+#Changed index file in ICP-1 branch
+![code changes in local](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%207.24.57%20PM.png)
 
-![ICP-9](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-30%20at%208.40.15%20AM.png)
-![ICP-10](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Image%208-30-21%20at%201.43%20PM.jpg)
-
-
-
-
+# Created pull request to add changes to main from ICP-1 branch
+![pullRequest](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Image%208-30-21%20at%201.43%20PM.jpg)
 
 
 
-![ICP-12](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%207.24.57%20PM.png)
+![fork](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-30%20at%208.40.15%20AM.png)
+
+
+
+
+
+
+
+
+
 
 ![ICP-13](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%207.25.36%20PM.png)
 
