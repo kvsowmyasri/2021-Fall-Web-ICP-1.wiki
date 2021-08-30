@@ -47,18 +47,17 @@ Welcome to the 2021-Fall-Web-ICP-1 wiki!
 ![ICP- issue](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-30%20at%201.41.36%20PM.png)
 
 
-Merge Pull Request to get the changes from ICP-1 branch to main
+# Merge Pull Request to get the changes from ICP-1 branch to main
 
 ![ICP-16](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%207.26.57%20PM.png)
 
-Merged Pull Request
+# Merged Pull Request
 ![ICP-merge](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%207.27.27%20PM.png)
 
-
-
-![ICP-17](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-30%20at%208.40.15%20AM.png)
-
+# Created an issue describing pull request
 ![issue](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Image%208-30-21%20at%201.43%20PM.jpg)
-![fork](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-30%20at%208.40.15%20AM.png)
+
+# forked angular project into my account
+![ICP-17](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-30%20at%208.40.15%20AM.png)
 
 
