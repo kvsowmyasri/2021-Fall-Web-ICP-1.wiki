@@ -31,6 +31,8 @@ Welcome to the 2021-Fall-Web-ICP-1 wiki!
 
 ![ICP-15](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%207.26.41%20PM.png)
 
+![ICP-merge](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%207.27.27%20PM.png)
+
 ![ICP-16](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%207.26.57%20PM.png)
 
 ![ICP-17](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-30%20at%208.40.15%20AM.png)
