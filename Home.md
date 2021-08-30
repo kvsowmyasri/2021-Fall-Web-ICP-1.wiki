@@ -4,6 +4,8 @@ Welcome to the 2021-Fall-Web-ICP-1 wiki!
 
 ![ICP-2](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.33.09%20PM.png)
 
+# Installed and Gitdesktop and Cloned the Repository
+
 ![ICP-3](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.37.42%20PM.png)
 
 ![ICP-4](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.38.24%20PM.png)
