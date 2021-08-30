@@ -1,6 +1,6 @@
 Welcome to the 2021-Fall-Web-ICP-1 wiki!
 
-# Create Repository
+# Created Repository
 
 ![ICP-2](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.33.09%20PM.png)
 
@@ -16,9 +16,15 @@ Welcome to the 2021-Fall-Web-ICP-1 wiki!
 
 ![ICP-5](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.42.28%20PM.png)
 
+# Committed the changes from WebStrom IDE
+
 ![ICP-6](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.44.45%20PM.png)
 
+# Pushed the same changes in WebStrom IDE
+
 ![ICP-7](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.45.12%20PM.png)
+
+
 
 ![ICP-8](https://github.com/kvsowmyasri/2021-Fall-Web-ICP-1/blob/main/Images/Screen%20Shot%202021-08-29%20at%206.47.33%20PM.png)
 
